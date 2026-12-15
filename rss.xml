@@ -1,0 +1,161 @@
+<!--
+	Blog
+	File:/rss.tpl.xml
+	Date:2026.05.16
+	By MIT License.
+	Copyright(c) 2021-2026 xtex.All rights reserved.
+-->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>梓瑶233</title>
+		<link>https://blog.ziyao.cc/</link>
+		<description>Blog posts</description>
+		<language>zh-cn</language>
+		<atom:link href="https://blog.ziyao.cc/rss.xml" rel="self" type="application/rss+xml" />
+		<item>
+	<title>四个 ISA 上的小栅栏（IA-32 & AMD64）</title>
+	<link>https://blog.ziyao.cc/fences_on_ia32_amd64.html</link>
+	<pubDate>01 Aug 2026 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-fences_on_ia32_amd64</guid>
+</item>
+<item>
+	<title>半夜的年终总结：我的 2025</title>
+	<link>https://blog.ziyao.cc/my_2025.html</link>
+	<pubDate>16 Feb 2026 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-my_2025</guid>
+</item>
+<item>
+	<title>No, lists.infraded.org doesn't run on BSD</title>
+	<link>https://blog.ziyao.cc/string_bsd_in_infradead_mail.html</link>
+	<pubDate>23 Sep 2025 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-string_bsd_in_infradead_mail</guid>
+</item>
+<item>
+	<title>我的 2024</title>
+	<link>https://blog.ziyao.cc/my_2024.html</link>
+	<pubDate>01 Feb 2025 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-my_2024</guid>
+</item>
+<item>
+	<title>How Linux Boots: the Linux Boot Protocol (RISC platforms)</title>
+	<link>https://blog.ziyao.cc/linux_boot_protocol.html</link>
+	<pubDate>28 Dec 2024 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-linux_boot_protocol</guid>
+</item>
+<item>
+	<title>Cataclysm-DDA 入门</title>
+	<link>https://blog.ziyao.cc/cdda_guide.html</link>
+	<pubDate>31 Dec 2023 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-cdda_guide</guid>
+</item>
+<item>
+	<title>在卫星上喊 CQ</title>
+	<link>https://blog.ziyao.cc/CQ_Satelite.html</link>
+	<pubDate>29 Nov 2023 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-CQ_Satelite</guid>
+</item>
+<item>
+	<title>记录 RISC-V QEMU 的一个坑</title>
+	<link>https://blog.ziyao.cc/riscv_qemu_pmp.html</link>
+	<pubDate>27 Apr 2023 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-riscv_qemu_pmp</guid>
+</item>
+<item>
+	<title>2022</title>
+	<link>https://blog.ziyao.cc/2022.html</link>
+	<pubDate>03 Jan 2023 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-2022</guid>
+</item>
+<item>
+	<title>asmbf: 汇编 brainfuck 解释器的实现</title>
+	<link>https://blog.ziyao.cc/asmbf.html</link>
+	<pubDate>22 Dec 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-asmbf</guid>
+</item>
+<item>
+	<title>Luogu P1880</title>
+	<link>https://blog.ziyao.cc/Luogu_P1880.html</link>
+	<pubDate>27 Oct 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Luogu_P1880</guid>
+</item>
+<item>
+	<title>逃离</title>
+	<link>https://blog.ziyao.cc/Fleeding.html</link>
+	<pubDate>04 Oct 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Fleeding</guid>
+</item>
+<item>
+	<title>CSP-S1 题目</title>
+	<link>https://blog.ziyao.cc/CSP_S1_2021.html</link>
+	<pubDate>21 Aug 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-CSP_S1_2021</guid>
+</item>
+<item>
+	<title>Alpine Linux 打包</title>
+	<link>https://blog.ziyao.cc/Alpine_Packaging.html</link>
+	<pubDate>14 Aug 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Alpine_Packaging</guid>
+</item>
+<item>
+	<title>动态规划初步</title>
+	<link>https://blog.ziyao.cc/DP_1.html</link>
+	<pubDate>12 Aug 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-DP_1</guid>
+</item>
+<item>
+	<title>洛谷 P1403</title>
+	<link>https://blog.ziyao.cc/Luogu_P1403.html</link>
+	<pubDate>06 Aug 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Luogu_P1403</guid>
+</item>
+<item>
+	<title>和式-技巧</title>
+	<link>https://blog.ziyao.cc/Sum_2.html</link>
+	<pubDate>27 Jul 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Sum_2</guid>
+</item>
+<item>
+	<title>微积分-洛必达法则</title>
+	<link>https://blog.ziyao.cc/Limit_L_Hospital.html</link>
+	<pubDate>26 Jul 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Limit_L_Hospital</guid>
+</item>
+<item>
+	<title>MathJax 测试</title>
+	<link>https://blog.ziyao.cc/MathJax_Test.html</link>
+	<pubDate>25 Jul 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-MathJax_Test</guid>
+</item>
+<item>
+	<title>和式-成套方法</title>
+	<link>https://blog.ziyao.cc/Sum_1.html</link>
+	<pubDate>25 Jul 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-Sum_1</guid>
+</item>
+<item>
+	<title>我的2021</title>
+	<link>https://blog.ziyao.cc/my-2021.html</link>
+	<pubDate>22 Apr 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-my-2021</guid>
+</item>
+<item>
+	<title>树莓派4B 系统重装</title>
+	<link>https://blog.ziyao.cc/rpi4b-system-reset.html</link>
+	<pubDate>13 Mar 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-rpi4b-system-reset</guid>
+</item>
+<item>
+	<title>友情链接</title>
+	<link>https://blog.ziyao.cc/links.html</link>
+	<pubDate>30 Jan 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-links</guid>
+</item>
+<item>
+	<title>About</title>
+	<link>https://blog.ziyao.cc/about.html</link>
+	<pubDate>30 Jan 2022 12:00:00 +0000</pubDate>
+	<guid isPermaLink="false">ziyao-blog-about</guid>
+</item>
+
+	</channel>
+</rss>
